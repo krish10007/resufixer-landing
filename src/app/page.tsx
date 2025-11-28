@@ -3,11 +3,11 @@ import type { ReactElement } from "react";
 
 export default function Home(): ReactElement {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen bg-slate-50 text-slate-900">
       {/* Accent bar */}
       <div className="h-1 w-full bg-gradient-to-r from-blue-500 via-sky-400 to-blue-600" />
 
-      <div className="mx-auto min-h-[calc(100vh-4px)] max-w-4xl px-4 pb-16 pt-8 sm:px-6 lg:px-8">
+      <div className="mx-auto min-h-[calc(100vh-4px)] max-w-3xl px-4 pb-16 pt-8 sm:max-w-4xl sm:px-6 lg:px-8">
         {/* LOGO */}
         <header className="mb-8 flex justify-center sm:mb-10">
           <div className="flex items-center gap-2">
@@ -20,20 +20,20 @@ export default function Home(): ReactElement {
           </div>
         </header>
 
-        <div className="space-y-14 sm:space-y-16">
+        <div className="space-y-12 sm:space-y-16">
           {/* HERO */}
           <section className="text-center">
-            <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-blue-50 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.16em] text-blue-700 ring-1 ring-blue-100">
+            <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-blue-50 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-blue-700 ring-1 ring-blue-100 sm:text-[11px]">
               <span className="inline-block h-2 w-2 rounded-full bg-blue-500" />
               Early access for students & new grads
             </div>
 
-            <h1 className="mx-auto mb-3 max-w-3xl text-balance text-[2rem] font-semibold leading-tight tracking-[-0.03em] text-slate-900 sm:mb-4 sm:text-[2.7rem]">
+            <h1 className="mx-auto mb-3 max-w-3xl px-1 text-balance text-[1.8rem] font-semibold leading-snug tracking-[-0.03em] text-slate-900 sm:mb-4 sm:px-0 sm:text-[2.7rem] sm:leading-tight">
               Stop guessing if your resume is{" "}
               <span className="text-blue-600">actually good.</span>
             </h1>
 
-            <p className="mx-auto mb-6 max-w-2xl text-[0.95rem] leading-relaxed text-slate-600 sm:mb-8 sm:text-[1rem]">
+            <p className="mx-auto mb-6 max-w-2xl px-1 text-[0.9rem] leading-relaxed text-slate-600 sm:mb-8 sm:px-0 sm:text-[0.95rem]">
               Resufixer gives you a{" "}
               <span className="font-semibold text-slate-900">
                 resume score, ATS check,
@@ -48,8 +48,7 @@ export default function Home(): ReactElement {
 
             {/* EMAIL FORM */}
             <section>
-              <div className="mx-auto mb-3 w-full max-w-xl rounded-2xl border border-slate-200 bg-white p-4 shadow-sm shadow-slate-200/80 sm:p-5">
-                {/* TODO: replace # with real endpoint */}
+              <div className="mx-auto mb-3 w-full max-w-xl rounded-2xl border border-slate-200 bg-white p-3 shadow-sm shadow-slate-200/80 sm:p-5">
                 <form
                   action="https://formspree.io/f/mvgjloqq"
                   method="POST"
@@ -64,19 +63,19 @@ export default function Home(): ReactElement {
                     value="resufixer-landing"
                   />
 
-                  {/* MUCH BIGGER ON MOBILE */}
+                  {/* Bigger, easy to tap on mobile */}
                   <input
                     id="email"
                     name="email"
                     type="email"
                     required
                     placeholder="Enter your email for early access"
-                    className="w-full h-16 sm:h-11 flex-1 rounded-xl border border-slate-300 bg-slate-50 px-4 text-[1.05rem] sm:text-[0.9rem] text-slate-900 outline-none placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100"
+                    className="h-12 w-full flex-1 rounded-xl border border-slate-300 bg-slate-50 px-4 text-[0.95rem] text-slate-900 outline-none placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100 sm:h-11 sm:text-[0.9rem]"
                   />
 
                   <button
                     type="submit"
-                    className="w-full sm:w-auto h-16 sm:h-11 shrink-0 rounded-xl bg-blue-600 px-6 sm:px-4 text-[1.05rem] sm:text-[0.9rem] font-semibold text-white shadow-sm shadow-blue-300 transition hover:bg-blue-500 active:scale-[0.98]"
+                    className="h-12 w-full shrink-0 rounded-xl bg-blue-600 px-5 text-[0.95rem] font-semibold text-white shadow-sm shadow-blue-300 transition hover:bg-blue-500 active:scale-[0.98] sm:h-11 sm:w-auto sm:px-4 sm:text-[0.9rem]"
                   >
                     Get early access
                   </button>
@@ -94,7 +93,6 @@ export default function Home(): ReactElement {
               </div>
             </section>
           </section>
-
           {/* end HERO */}
 
           {/* MOCKUP CARD — redesigned */}
@@ -108,7 +106,7 @@ export default function Home(): ReactElement {
                     <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-400">
                       Preview
                     </p>
-                    <p className="text-[0.98rem] font-semibold tracking-[-0.02em] text-slate-900">
+                    <p className="text-[0.95rem] font-semibold tracking-[-0.02em] text-slate-900 sm:text-[0.98rem]">
                       Resume score for Software Engineer Intern
                     </p>
                   </div>
@@ -120,14 +118,14 @@ export default function Home(): ReactElement {
                 {/* Main row */}
                 <div className="mb-6 flex flex-col gap-5 sm:flex-row sm:items-center">
                   {/* Score block */}
-                  <div className="flex h-24 w-24 items-center justify-center rounded-3xl bg-gradient-to-b from-slate-900 to-slate-800 text-blue-300 shadow-md shadow-slate-900/40">
-                    <span className="text-4xl font-semibold tracking-[-0.08em]">
+                  <div className="flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-b from-slate-900 to-slate-800 text-blue-300 shadow-md shadow-slate-900/40 sm:h-24 sm:w-24">
+                    <span className="text-3xl font-semibold tracking-[-0.08em] sm:text-4xl">
                       82
                     </span>
                   </div>
 
                   {/* Summary */}
-                  <div className="space-y-1 text-[0.9rem] leading-relaxed text-slate-600">
+                  <div className="space-y-1 text-[0.88rem] leading-relaxed text-slate-600 sm:text-[0.9rem]">
                     <p>
                       <span className="font-semibold text-slate-900">
                         Strong resume,
@@ -207,10 +205,10 @@ export default function Home(): ReactElement {
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-blue-600">
               The problem
             </p>
-            <h2 className="mt-1 text-[1.3rem] font-semibold tracking-[-0.02em] text-slate-900 sm:text-[1.45rem]">
+            <h2 className="mt-1 text-[1.2rem] font-semibold tracking-[-0.02em] text-slate-900 sm:text-[1.45rem]">
               Why most student resumes don&apos;t get replies
             </h2>
-            <p className="mx-auto mt-2 max-w-2xl text-[0.95rem] leading-relaxed text-slate-600">
+            <p className="mx-auto mt-2 max-w-2xl px-1 text-[0.9rem] leading-relaxed text-slate-600 sm:px-0 sm:text-[0.95rem]">
               You upload a PDF, hit apply 50 times, and hope for the best. No
               one really tells you what&apos;s wrong or how to fix it.
             </p>
@@ -279,7 +277,7 @@ export default function Home(): ReactElement {
               </div>
             </div>
 
-            <p className="mx-auto mt-4 max-w-2xl text-[0.95rem] leading-relaxed text-slate-600">
+            <p className="mx-auto mt-4 max-w-2xl px-1 text-[0.9rem] leading-relaxed text-slate-600 sm:px-0 sm:text-[0.95rem]">
               Resufixer turns that confusion into{" "}
               <span className="font-semibold text-slate-900">
                 clear, simple feedback
@@ -293,10 +291,10 @@ export default function Home(): ReactElement {
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-blue-600">
               What you get
             </p>
-            <h2 className="mt-1 text-[1.3rem] font-semibold tracking-[-0.02em] text-slate-900 sm:text-[1.45rem]">
+            <h2 className="mt-1 text-[1.2rem] font-semibold tracking-[-0.02em] text-slate-900 sm:text-[1.45rem]">
               Designed for students and new grads
             </h2>
-            <p className="mx-auto mt-2 max-w-2xl text-[0.95rem] leading-relaxed text-slate-600">
+            <p className="mx-auto mt-2 max-w-2xl px-1 text-[0.9rem] leading-relaxed text-slate-600 sm:px-0 sm:text-[0.95rem]">
               The first version of Resufixer focuses on helping you get your
               resume ready for{" "}
               <span className="font-semibold text-slate-900">
@@ -349,25 +347,25 @@ export default function Home(): ReactElement {
             <p className="text-xs font-semibold uppercase tracking-wide text-blue-600">
               Who it&apos;s for
             </p>
-            <h2 className="mt-1 text-lg font-semibold text-slate-900 sm:text-xl">
+            <h2 className="mt-1 text-[1.2rem] font-semibold text-slate-900 sm:text-xl">
               If you&apos;re working on your first serious resume, this is for
               you
             </h2>
 
             <div className="mt-4 flex flex-wrap justify-center gap-3 text-sm">
-              <div className="rounded-full border border-slate-200 bg-white px-4 py-2 shadow-sm">
+              <div className="rounded-full border border-slate-200 bg-white px-4 py-2 text-slate-800 shadow-sm">
                 🎓 College students
               </div>
-              <div className="rounded-full border border-slate-200 bg-white px-4 py-2 shadow-sm">
+              <div className="rounded-full border border-slate-200 bg-white px-4 py-2 text-slate-800 shadow-sm">
                 💼 Internship & co-op applicants
               </div>
-              <div className="rounded-full border border-slate-200 bg-white px-4 py-2 shadow-sm">
+              <div className="rounded-full border border-slate-200 bg-white px-4 py-2 text-slate-800 shadow-sm">
                 🔁 New grads & early switchers
               </div>
             </div>
 
-            <div className="mx-auto mt-8 max-w-2xl rounded-2xl border border-slate-200 bg-white p-5 text-left text-sm text-slate-600 shadow-sm">
-              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-400">
+            <div className="mx-auto mt-8 max-w-2xl rounded-2xl border border-slate-200 bg-white p-5 text-left text-[0.9rem] text-slate-600 shadow-sm sm:text-sm">
+              <p className="mb-2 text-[11px] font-semibold uppercase tracking-wide text-slate-400">
                 Built by a student
               </p>
               <p className="mb-2">
